@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickRecipe System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>QuickRecipe System</h1>
+        <p>Discover and manage your favorite recipes</p>
+    </header>
+    
+    <main>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+            <button id="searchBtn">Search</button>
+        </div>
+        
+        <div id="recipe-list-container" class="recipe-list-container">
+            <div class="recipe-card-container" id="recipeCards">
+                <!-- Recipe cards will be dynamically loaded here -->
+            </div>
+        </div>
+        
+        <div id="recipe-details" class="recipe-details hidden">
+            <button id="backBtn" class="back-btn">← Back to Recipes</button>
+            <div id="recipe-content">
+                <!-- Detailed recipe view will be loaded here -->
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 QuickRecipe System - Your culinary companion</p>
+    </footer>
+    
+    <script type="module" src="config.js"></script>
+    <script type="module" src="utils/formatter.js"></script>
+    <script type="module" src="api/recipeService.js"></script>
+    <script type="module" src="components/RecipeCard.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

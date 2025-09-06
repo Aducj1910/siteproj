@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Spaghetti Carbonara",
+    "description": "A traditional Italian pasta dish with eggs, cheese, pancetta, and black pepper. Simple ingredients create an incredibly rich and satisfying meal.",
+    "image": "https://images.unsplash.com/photo-1621996346565-e3dbc353d5e5?w=400&h=300&fit=crop",
+    "cookTime": "20 minutes",
+    "servings": 4,
+    "difficulty": "medium",
+    "ingredients": [
+      "400g spaghetti",
+      "200g pancetta or guanciale, diced",
+      "4 large eggs",
+      "100g Pecorino Romano cheese, grated",
+      "50g Parmesan cheese, grated",
+      "Freshly ground black pepper",
+      "Salt for pasta water",
+      "2 cloves garlic (optional)"
+    ],
+    "instructions": [
+      "Bring a large pot of salted water to boil and cook spaghetti according to package directions until al dente.",
+      "While pasta cooks, heat a large skillet over medium heat. Add pancetta and cook until crispy, about 5-7 minutes.",
+      "In a bowl, whisk together eggs, Pecorino Romano, Parmesan, and plenty of black pepper.",
+      "Reserve 1 cup of pasta cooking water before draining the spaghetti.",
+      "Add the hot, drained pasta to the skillet with pancetta. Remove from heat.",
+      "Quickly add the egg mixture to the pasta, tossing vigorously to create a creamy sauce. Add pasta water as needed.",
+      "Serve immediately with extra cheese and black pepper."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Thai Green Curry with Chicken",
+    "description": "An aromatic and spicy Thai curry with tender chicken, vegetables, and fresh herbs in creamy coconut milk. Perfect balance of heat and flavor.",
+    "image": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=400&h=300&fit=crop",
+    "cookTime": "35 minutes",
+    "servings": 6,
+    "difficulty": "medium",
+    "ingredients": [
+      "2 lbs chicken thighs, cut into bite-sized pieces",
+      "2 cans (14 oz each) coconut milk",
+      "3-4 tablespoons green curry paste",
+      "2 tablespoons fish sauce",
+      "1 tablespoon brown sugar",
+      "1 Thai eggplant, sliced (or 1 regular eggplant)",
+      "1 red bell pepper, sliced",
+      "1 cup green beans, trimmed",
+      "4-5 Thai basil leaves",
+      "2 kaffir lime leaves",
+      "2 Thai chilies (optional, for extra heat)",
+      "Jasmine rice for serving"
+    ],
+    "instructions": [
+      "Heat 1/2 cup of coconut milk in a large pot or wok over medium-high heat until it begins to separate.",
+      "Add green curry paste and cook, stirring constantly, for 2-3 minutes until fragrant.",
+      "Add chicken pieces and cook until they change color, about 5 minutes.",
+      "Pour in remaining coconut milk, fish sauce, and brown sugar. Bring to a gentle boil.",
+      "Add eggplant, bell pepper, and green beans. Simmer for 15-20 minutes until vegetables are tender.",
+      "Stir in Thai basil leaves, kaffir lime leaves, and Thai chilies if using.",
+      "Taste and adjust seasoning. Serve hot over jasmine rice."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Classic Chocolate Chip Cookies",
+    "description": "Perfectly chewy and crispy chocolate chip cookies with golden edges and soft centers. The ultimate comfort food treat that never goes out of style.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&h=300&fit=crop",
+    "cookTime": "25 minutes",
+    "servings": 24,
+    "difficulty": "easy",
+    "ingredients": [
+      "2 1/4 cups all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "1 cup (2 sticks) butter, softened",
+      "3/4 cup granulated sugar",
+      "3/4 cup packed brown sugar",
+      "2 large eggs",
+      "2 tsp vanilla extract",
+      "2 cups semi-sweet chocolate chips",
+      "1 cup chopped walnuts (optional)"
+    ],
+    "instructions": [
+      "Preheat oven to 375°F (190°C). Line baking sheets with parchment paper.",
+      "In a medium bowl, whisk together flour, baking soda, and salt. Set aside.",
+      "In a large bowl, cream together softened butter and both sugars until light and fluffy, about 3-4 minutes.",
+      "Beat in eggs one at a time, then add vanilla extract.",
+      "Gradually mix in the flour mixture until just combined. Don't overmix.",
+      "Fold in chocolate chips and walnuts if using.",
+      "Drop rounded tablespoons of dough onto prepared baking sheets, spacing them 2 inches apart.",
+      "Bake for 9-11 minutes until golden brown around edges but still soft in centers.",
+      "Cool on baking sheets for 5 minutes before transferring to wire racks."
+    ]
+  }
+]
